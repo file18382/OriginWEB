@@ -138,8 +138,8 @@ function updateTransformS2(y) {
     y = Math.min(dampY_cc(y), 200);
     const x = y / 3.5;
     statusBarLeft.style.transition = statusBarRight.style.transition =
-        "transform 0.08s, translate calc(0.3s * var(--bg-speedAnimation))";
-    controlCenterEditorGroup.style.transition = gridCC.style.transition = "all 0.08s";
+        "translate calc(0.3s * var(--bg-speedAnimation))";
+    controlCenterEditorGroup.style.transition = gridCC.style.transition = "none";
     statusBarRight.style.transform = `translateY(${y / 1.1}px) translateX(${-Math.min(x, 10)}px)`;
     statusBarLeft.style.transform = `translateY(${y / 1.1}px) translateX(${Math.min(x, 10)}px)`;
     gridCC.style.rowGap = `calc(23px + ${y / 8}px)`;
@@ -234,8 +234,8 @@ function updateTransformS2_open(y) {
     let x = (y + DRAG_THRESHOLD_cc) / 3.5;
 
     statusBarLeft.style.transition = statusBarRight.style.transition =
-        "transform 0.08s, translate calc(0.3s * var(--bg-speedAnimation))";
-    controlCenterEditorGroup.style.transition = gridCC.style.transition = "all 0.08s";
+        "translate calc(0.3s * var(--bg-speedAnimation))";
+    controlCenterEditorGroup.style.transition = gridCC.style.transition = "none";
 
     y = Math.max(y, -34);
     x = Math.max(x, -10);
